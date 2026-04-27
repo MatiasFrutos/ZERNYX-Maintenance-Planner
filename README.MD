@@ -4,9 +4,9 @@ ZERNYX Maintenance Planner es una herramienta de escritorio desarrollada en C# W
 
 Está pensada para pymes, técnicos, áreas de mantenimiento, soporte IT, seguridad electrónica, edificios, talleres, plantas, oficinas y cualquier entorno donde sea necesario controlar equipos, vencimientos, responsables y tareas pendientes.
 
-============================================================
+==============================
 DESCRIPCIÓN GENERAL
-============================================================
+==============================
 
 ZERNYX Maintenance Planner permite administrar mantenimientos técnicos desde una interfaz local, simple y profesional.
 
@@ -14,9 +14,9 @@ La herramienta permite cargar activos o equipos, asignarles una fecha programada
 
 El sistema guarda los datos localmente en formato JSON, sin necesidad de base de datos ni conexión a internet.
 
-============================================================
+===============================
 FUNCIONALIDADES PRINCIPALES
-============================================================
+===============================
 
 - Crear mantenimientos técnicos.
 - Editar mantenimientos existentes.
