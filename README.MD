@@ -40,7 +40,7 @@ FUNCIONALIDADES PRINCIPALES
 - Guardar información localmente.
 - Cargar datos automáticamente al iniciar.
 
-============================================================
+
 TIPOS DE MANTENIMIENTO DISPONIBLES
 ============================================================
 
@@ -54,7 +54,7 @@ TIPOS DE MANTENIMIENTO DISPONIBLES
 - Software / Sistema
 - Otro
 
-============================================================
+
 ESTADOS DISPONIBLES
 ============================================================
 
@@ -64,7 +64,7 @@ ESTADOS DISPONIBLES
 - Postergado
 - Cancelado
 
-============================================================
+
 PRIORIDADES DISPONIBLES
 ============================================================
 
@@ -73,7 +73,7 @@ PRIORIDADES DISPONIBLES
 - Alta
 - Crítica
 
-============================================================
+
 MÉTRICAS DEL PANEL
 ============================================================
 
@@ -91,7 +91,7 @@ Cantidad de mantenimientos cuya fecha programada ya venció y todavía no fueron
 7 DÍAS:
 Cantidad de mantenimientos próximos a vencer dentro de los próximos 7 días.
 
-============================================================
+
 TECNOLOGÍAS UTILIZADAS
 ============================================================
 
@@ -102,7 +102,7 @@ Persistencia local: JSON
 Sistema operativo objetivo: Windows
 Dependencias externas: Ninguna
 
-============================================================
+
 ESTRUCTURA DEL PROYECTO
 ============================================================
 
@@ -113,7 +113,7 @@ ZERNYX-Maintenance-Planner/
 ├─ MainForm.cs
 └─ README.md
 
-============================================================
+
 REQUISITOS
 ============================================================
 
@@ -127,7 +127,7 @@ Verificar versión instalada de .NET:
 
 dotnet --version
 
-============================================================
+
 CREAR EL PROYECTO DESDE CERO
 ============================================================
 
@@ -145,7 +145,7 @@ Program.cs
 MainForm.cs
 ZERNYX-Maintenance-Planner.csproj
 
-============================================================
+
 CONFIGURACIÓN DEL ARCHIVO .CSPROJ
 ============================================================
 
@@ -163,7 +163,7 @@ El archivo ZERNYX-Maintenance-Planner.csproj debe tener una configuración simil
 
 </Project>
 
-============================================================
+
 COMANDOS PARA EJECUTAR
 ============================================================
 
@@ -186,7 +186,7 @@ dotnet restore
 dotnet build
 dotnet run
 
-============================================================
+
 GENERAR EJECUTABLE .EXE
 ============================================================
 
@@ -198,7 +198,6 @@ El ejecutable queda en:
 
 bin\Release\net8.0-windows\win-x64\publish\
 
-============================================================
 EJECUTAR EL .EXE
 ============================================================
 
@@ -212,7 +211,6 @@ ZERNYX-Maintenance-Planner.exe
 
 El nombre exacto puede variar según el nombre configurado en el proyecto.
 
-============================================================
 ARCHIVOS PRINCIPALES
 ============================================================
 
@@ -256,7 +254,6 @@ C:\Users\TU_USUARIO\AppData\Roaming\ZERNYX\MaintenancePlanner\maintenance_items.
 
 El archivo se crea automáticamente al ejecutar la aplicación por primera vez.
 
-============================================================
 DATOS DE PRUEBA
 ============================================================
 
@@ -268,7 +265,6 @@ Si no existe un archivo de datos previo, la aplicación crea algunos registros i
 
 Estos registros sirven para visualizar la herramienta funcionando desde el primer inicio.
 
-============================================================
 USO BÁSICO
 ============================================================
 
